@@ -3823,8 +3823,8 @@
     "price": 19,
     "featured": false,
     "minOrder": 100,
-    "size": "100 MM X 220 MM",
-    "material": "230 GSM BLUE + 260 GSM OFF WHITE",
+    "size": "175mmx175mm",
+    "material": "260 gsm violet+260 gsm off white",
     "description": "DIGITAL PRINTING",
     "instagram_url": "",
     "extraCharges": [],
@@ -3844,10 +3844,10 @@
     "variants": [
       {
         "name": "MEDIUM",
-        "size_id": 9,
-        "material_id": 10,
-        "size": "100 MM X 220 MM",
-        "material": "230 GSM BLUE + 260 GSM OFF WHITE",
+        "size_id": 7,
+        "material_id": 13,
+        "size": "175mmx175mm",
+        "material": "260 gsm violet+260 gsm off white",
         "price": 19
       }
     ]
