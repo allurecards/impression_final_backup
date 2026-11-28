@@ -90,8 +90,8 @@
     "price": 35,
     "featured": true,
     "minOrder": 100,
-    "size": "195 MM X 195 MM",
-    "material": "195 MM X 195 MM · 350 GSM ZANDERS (GERMAN) NATURAL HAMMER TEXTURE",
+    "size": "14X20 CM",
+    "material": "260 GSM FABRIANO CLASSIC TEXTURED",
     "description": "PREMIUMDIGITAL PRINTING",
     "instagram_url": "https://www.instagram.com/p/De6myOEyXnX/?hl=en",
     "extraCharges": [],
@@ -122,10 +122,10 @@
     "variants": [
       {
         "name": "MEDIUM",
-        "size_id": 4,
-        "material_id": 9,
-        "size": "195 MM X 195 MM",
-        "material": "195 MM X 195 MM · 350 GSM ZANDERS (GERMAN) NATURAL HAMMER TEXTURE",
+        "size_id": 6,
+        "material_id": 4,
+        "size": "14X20 CM",
+        "material": "260 GSM FABRIANO CLASSIC TEXTURED",
         "price": 35
       }
     ]
